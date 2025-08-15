@@ -1,0 +1,21 @@
+plugins {
+    id 'java'
+    id 'io.freefair.lombok' version '6.4.1'
+    id 'application'
+    id 'io.spring.dependency-management' version '1.0.11.RELEASE'
+    id 'org.springframework.boot' version '2.6.4'
+}
+
+group 'co.cubestudio'
+version '0.666'
+jar.archiveBaseName = 'sample-springboot-application'
+mainClassName = 'co.cubestudio.SpringStarterApplication'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation('org.springframework.boot:spring-boot-starter-web')
+    implementation 'org.springframework.boot:spring-boot-starter-websocket'
+}
